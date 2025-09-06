@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenv
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Large model or binary files (handle with Git LFS or external storage)
+model/
+*.dat
+*.bin
+
+# Optional: output files you don't want tracked
+salary_slips/
